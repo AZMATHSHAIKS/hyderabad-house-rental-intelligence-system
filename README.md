@@ -31,7 +31,7 @@ hyderabad-house-rental-intelligence-system/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-│
+│──house_rent_data_cleaning_and_ml.ipynb
 ├── datasets/
 │   ├── metro_stations_clean.csv
 │   └── bus_stops_clean.csv
